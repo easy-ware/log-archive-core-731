@@ -1,2 +1,7 @@
 # log-archive-core-731
-Build artifact cache for CI/CD
+
+Machine learning model checkpoint storage.
+
+## Overview
+
+This repository stores versioned model weights and training artifacts for the ML pipeline.
